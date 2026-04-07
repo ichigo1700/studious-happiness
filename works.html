@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品 | 邵程 - 江阳城建职业学院</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { background: linear-gradient(145deg, #0b0e17, #11151f); color: #f0f3fa; font-family: 'Segoe UI', sans-serif; }
+        .nav-card-container { border-radius: 1.75rem; background: rgba(18,22,35,0.85); backdrop-filter: blur(2px); margin-bottom: 2rem; }
+        .navbar-nav .nav-link { color: #eef2ff !important; font-weight: 500; padding: 0.6rem 1.2rem; border-radius: 2.5rem; transition: 0.25s; }
+        .navbar-nav .nav-link:hover { background-color: rgba(255,255,255,0.12); transform: translateY(-2px); }
+        .navbar-nav .nav-item .active { background-color: #0d6efd; color: white !important; }
+        .navbar-brand { font-weight: 700; font-size: 1.5rem; background: linear-gradient(135deg,#fff,#b9c8ff); -webkit-background-clip: text; background-clip: text; color: transparent !important; }
+        .profile-avatar-mini { width: 40px; height: 40px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.4); transition: 0.2s; }
+        .work-item { background: rgba(30,35,55,0.7); border-radius: 1.25rem; overflow: hidden; transition: 0.3s; height: 100%; backdrop-filter: blur(4px); }
+        .work-item:hover { transform: translateY(-6px); background: rgba(40,46,70,0.9); }
+        .work-img { height: 180px; background: linear-gradient(145deg, #1f2a44, #0f1422); display: flex; align-items: center; justify-content: center; font-size: 4rem; color: #5f7fbf; }
+        footer { border-top: 1px solid rgba(255,255,255,0.1); background: rgba(10,12,20,0.6); border-radius: 2rem; padding: 1.5rem; margin-top: 2.5rem; text-align: center; }
+        .btn-outline-custom { border-color: #3b82f6; color: #b9d0ff; border-radius: 2rem; }
+        .btn-outline-custom:hover { background-color: #0d6efd; color: white; }
+    </style>
+</head>
+<body>
+<div class="container py-3">
+    <div class="nav-card-container p-2 p-md-3">
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid px-0">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-code-branch me-2"></i>ShaoCheng</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav ms-auto mb-2 mb-md-0 align-items-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">关于我</a></li>
+                        <li class="nav-item"><a class="nav-link" href="skills.html">技能</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="works.html">作品</a></li>
+                        <li class="nav-item ms-md-3 mt-2 mt-md-0">
+                            <a href="about.html"><img class="profile-avatar-mini" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='100' cy='100' r='100' fill='url(%23grad)'/%3E%3Ctext x='100' y='138' font-size='80' fill='white' text-anchor='middle' font-weight='bold'%3ES%3C/text%3E%3C/svg%3E" alt="头像"></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <h1 class="text-center mb-4"><i class="fas fa-layer-group me-2"></i> 我的作品</h1>
+    <p class="text-center text-light-emphasis mb-5">课程实训、个人项目与参赛作品</p>
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+            <div class="work-item">
+                <div class="work-img"><i class="fas fa-chart-line"></i></div>
+                <div class="p-3">
+                    <h5>校园数据仪表板</h5>
+                    <p class="small">课程设计作品，使用ECharts展示校园能耗、图书馆人流等数据，支持响应式。</p>
+                    <span class="badge bg-primary">HTML/CSS/JS</span>
+                    <span class="badge bg-info">ECharts</span>
+                    <div class="mt-2"><a href="#" class="btn btn-sm btn-outline-custom">查看详情 →</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="work-item">
+                <div class="work-img"><i class="fas fa-cloud-sun"></i></div>
+                <div class="p-3">
+                    <h5>泸州天气助手</h5>
+                    <p class="small">接入高德/和风天气API，实现城市天气查询、未来预报，适配移动端。</p>
+                    <span class="badge bg-primary">Vue.js</span>
+                    <span class="badge bg-info">Axios</span>
+                    <div class="mt-2"><a href="#" class="btn btn-sm btn-outline-custom">查看详情 →</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="work-item">
+                <div class="work-img"><i class="fas fa-store"></i></div>
+                <div class="p-3">
+                    <h5>校园二手交易平台</h5>
+                    <p class="small">团队实训项目，实现商品发布、卡片展示、模拟登录，前端完整Demo。</p>
+                    <span class="badge bg-primary">Bootstrap 5</span>
+                    <span class="badge bg-info">LocalStorage</span>
+                    <div class="mt-2"><a href="#" class="btn btn-sm btn-outline-custom">查看详情 →</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="work-item">
+                <div class="work-img"><i class="fas fa-mobile-alt"></i></div>
+                <div class="p-3">
+                    <h5>个人作品集网站</h5>
+                    <p class="small">您当前浏览的正是我的作品集，完全响应式，统一导航，深色主题。</p>
+                    <span class="badge bg-primary">HTML5/CSS3</span>
+                    <span class="badge bg-info">Bootstrap</span>
+                    <div class="mt-2"><a href="#" class="btn btn-sm btn-outline-custom">查看详情 →</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="work-item">
+                <div class="work-img"><i class="fas fa-calculator"></i></div>
+                <div class="p-3">
+                    <h5>互动计算器应用</h5>
+                    <p class="small">JavaScript实现标准计算器功能，具有界面美化与键盘支持。</p>
+                    <span class="badge bg-primary">原生JS</span>
+                    <span class="badge bg-info">CSS Grid</span>
+                    <div class="mt-2"><a href="#" class="btn btn-sm btn-outline-custom">查看详情 →</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="work-item">
+                <div class="work-img"><i class="fas fa-map-marked-alt"></i></div>
+                <div class="p-3">
+                    <h5>泸州地标导览</h5>
+                    <p class="small">结合高德地图API，展示泸州著名景点（张坝桂圆林、尧坝古镇等）。</p>
+                    <span class="badge bg-primary">地图API</span>
+                    <span class="badge bg-info">响应式</span>
+                    <div class="mt-2"><a href="#" class="btn btn-sm btn-outline-custom">查看详情 →</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 邵程 · 江阳城建职业学院 · 四川泸州</p>
+        <p class="small opacity-75">更多作品持续更新中...</p>
+    </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
